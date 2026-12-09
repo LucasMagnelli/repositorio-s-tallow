@@ -1,0 +1,36 @@
+SÓ TALLOW
+Landing page estática para Cloudflare Pages
+
+PUBLICAR
+
+Use um projeto Direct Upload do Cloudflare Pages e selecione o arquivo ZIP
+na opção de arrastar e soltar do painel. O index.html fica na raiz do pacote.
+Não é preciso instalar dependências, rodar um build ou descompactar para
+usar a opção de upload do painel.
+
+Documentação oficial
+https://developers.cloudflare.com/pages/get-started/direct-upload/
+
+PRÉVIA LOCAL
+
+Extraia os arquivos para uma pasta e abra index.html no navegador. Para servir
+a pasta via HTTP, use python -m http.server 8000 dentro dela e abra
+http://localhost:8000.
+
+CONECTAR PEDIDOS E PREÇO
+
+1. Extraia o pacote e abra assets/config.js com um editor de texto.
+2. Preencha checkoutUrl com o endereço HTTPS real do checkout ou um link
+   wa.me autorizado pela marca. Deixe vazio para exibir a disponibilidade.
+3. Opcionalmente, preencha priceBrl com o valor real em reais, como número
+   com ponto decimal e sem aspas. Deixe null para ocultar o preço.
+4. Recompacte o conteúdo da pasta, com index.html diretamente na raiz do ZIP,
+   e envie o novo pacote ao Cloudflare Pages.
+
+IMAGENS E CONTEÚDO
+
+O pote interativo é um modelo tridimensional em WebGL. A foto frontal enviada
+pela marca fornece o rótulo e a vista em SVG. As demais vistas também contam
+com imagens estáticas para navegadores sem WebGL. O perfil e a tampa são
+reconstruções visuais baseadas na foto frontal.
+As fontes das comparações sobre calor e composição estão no rodapé da página.
